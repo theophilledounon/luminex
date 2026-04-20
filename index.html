@@ -1,0 +1,455 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>DiasporaConnect — L'argent, sans frontières.</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+ 
+<nav id="navbar">
+  <div class="logo">
+    <div class="logo-icon">DC</div>
+    DiasporaConnect
+  </div>
+  <ul class="nav-links">
+    <li><a href="#profiles">Pour la Diaspora</a></li>
+    <li><a href="#profiles">Béninois au Bénin</a></li>
+    <li><a href="#how">Comment ça marche</a></li>
+  </ul>
+  <button class="nav-cta" id="navCta">Commencer →</button>
+  <button class="hamburger" id="hamburger" aria-label="Menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+ 
+<!-- MENU MOBILE -->
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#profiles">Pour la Diaspora</a>
+  <a href="#profiles">Béninois au Bénin</a>
+  <a href="#how">Comment ça marche</a>
+  <a href="#simulator">Simulateur</a>
+  <a href="#parcours">Parcours</a>
+  <button class="btn-main" style="width:100%;margin-top:.5rem;">Commencer →</button>
+</div>
+ 
+<!-- HERO -->
+<section class="hero">
+  <div>
+    <span class="hero-tag">✦ LA BANQUE DU FUTUR</span>
+    <h1>L'argent,<br><span class="or">sans frontières.</span></h1>
+    <p>Une plateforme unique pour gérer vos finances, que vous soyez de la diaspora ou résident au Bénin. Frais proches de zéro, transfert en moins de 30 min.</p>
+    <div class="hero-btns">
+      <button class="btn-main">Commencer un transfert →</button>
+      <button class="btn-sec">Voir la démo</button>
+    </div>
+    <div class="trust-row">
+      <div class="trust-item"><span class="trust-dot"></span>Sécurité Bancaire</div>
+      <div class="trust-item"><span class="trust-dot"></span>Mobile First</div>
+      <div class="trust-item"><span class="trust-dot"></span>Celo Blockchain</div>
+    </div>
+  </div>
+  <div class="phone-wrap">
+    <div class="phone">
+      <div class="p-notch"></div>
+      <div class="p-greeting">Bonjour, Aminata 👋</div>
+      <div class="p-sub">Où envoyez-vous de l'argent aujourd'hui ?</div>
+      <div class="p-card">
+        <div class="p-label">VOUS ENVOYEZ</div>
+        <div class="p-row">
+          <div class="p-amount">200</div>
+          <div class="cur-pill">🇺🇸 USD ∨</div>
+        </div>
+      </div>
+      <div class="swap">⇅</div>
+      <div class="p-card">
+        <div class="p-label">ILS REÇOIVENT</div>
+        <div class="p-row">
+          <div class="p-amount" style="color:var(--gr)">118 400</div>
+          <div class="cur-pill">🌍 XOF ∨</div>
+        </div>
+      </div>
+      <div class="fee-box">
+        <div class="fee-main">✓ Frais : 0.8% — Soit 1,60 USD</div>
+        <div class="fee-vs">🔔 vs WU : jusqu'à 22 USD de frais</div>
+      </div>
+      <button class="p-cta">Commencer un transfert →</button>
+    </div>
+    <div class="notif">
+      <div class="notif-ico">✓</div>
+      <div>
+        <div class="notif-t">Transfert Reçu</div>
+        <div class="notif-s">À l'instant</div>
+      </div>
+    </div>
+  </div>
+</section>
+ 
+<!-- PROFILES -->
+<section class="profiles" id="profiles">
+  <div class="section-header">
+    <div class="sec-tag">POUR QUI ?</div>
+    <h2>Une app, deux réalités.</h2>
+    <p>DiasporaConnect s'adapte à vous — que vous envoyiez depuis l'étranger ou receviez au Bénin.</p>
+  </div>
+  <div class="profiles-grid">
+    <div class="pcard oa">
+      <div class="pcard-icon pio">🌍</div>
+      <h3>Pour la Diaspora</h3>
+      <p>Envoyez de l'argent, investissez au pays et gérez vos comptes en toute simplicité depuis l'étranger.</p>
+      <ul class="feat-list">
+        <li><span class="chk chk-o">✓</span>Transfert EUR/USD → XOF instantané</li>
+        <li><span class="chk chk-o">✓</span>Frais 10x moins chers que Western Union</li>
+        <li><span class="chk chk-o">✓</span>Contacts favoris (Maman, Papa...)</li>
+        <li><span class="chk chk-o">✓</span>Suivi en temps réel de chaque envoi</li>
+        <li><span class="chk chk-o">✓</span>Arrivée en moins de 30 minutes</li>
+      </ul>
+      <a href="#" class="plink plink-o">Accéder à mon espace →</a>
+    </div>
+    <div class="pcard ga">
+      <div class="pcard-icon pig">📍</div>
+      <h3>Béninois au Bénin</h3>
+      <p>Recevez vos fonds instantanément, payez vos factures et accédez à des services financiers modernes.</p>
+      <ul class="feat-list">
+        <li><span class="chk chk-g">✓</span>Réception instantanée sur mobile</li>
+        <li><span class="chk chk-g">✓</span>Paiement marchand via QR Code</li>
+        <li><span class="chk chk-g">✓</span>Paiement SBEE, SONEB et plus</li>
+        <li><span class="chk chk-g">✓</span>Solde disponible en XOF</li>
+        <li><span class="chk chk-g">✓</span>Aucune banque requise</li>
+      </ul>
+      <a href="#" class="plink plink-g">Ouvrir mon compte →</a>
+    </div>
+  </div>
+</section>
+ 
+<!-- HOW IT WORKS -->
+<section class="how" id="how">
+  <div class="sec-tag">COMMENT ÇA MARCHE</div>
+  <h2 style="font-family:'Syne',sans-serif;font-size:30px;font-weight:800;margin-bottom:0;">Simple en 3 étapes.</h2>
+  <div class="steps-grid">
+    <div class="step">
+      <div class="step-n">1</div>
+      <h4>Connecte ton wallet</h4>
+      <p>Crée un compte en 2 minutes. Aucune banque requise, juste ton numéro de téléphone.</p>
+    </div>
+    <div class="step">
+      <div class="step-n">2</div>
+      <h4>Saisis le montant</h4>
+      <p>Entre la somme à envoyer. Tu vois en temps réel ce que ta famille recevra en XOF.</p>
+    </div>
+    <div class="step">
+      <div class="step-n">3</div>
+      <h4>Confirme et envoie</h4>
+      <p>Transaction sécurisée sur Celo. Arrivée en moins de 30 min sur MTN MoMo ou Moov Money.</p>
+    </div>
+  </div>
+</section>
+ 
+<!-- SIMULATEUR INTERACTIF -->
+<section class="simulator" id="simulator">
+  <div class="sim-inner">
+    <div class="sim-left">
+      <div class="sec-tag">SIMULATEUR</div>
+      <h2>Calculez vos économies en temps réel.</h2>
+      <p>Entrez un montant et voyez immédiatement ce que votre famille reçoit — et combien vous économisez par rapport aux opérateurs traditionnels.</p>
+      <div class="comp-box">
+        <div class="comp-row"><span>Western Union (frais ~8%)</span><span class="comp-bad" id="wu-fee">−16.00 USD</span></div>
+        <div class="comp-row"><span>MoneyGram (frais ~7%)</span><span class="comp-bad" id="mg-fee">−14.00 USD</span></div>
+        <div style="border-top:1px solid var(--bd);margin:6px 0;"></div>
+        <div class="comp-row"><span style="font-weight:600;color:var(--dk);">DiasporaConnect (frais 0.8%)</span><span class="comp-good" id="dc-fee">−1.60 USD</span></div>
+        <div class="comp-row" style="margin-top:4px;"><span style="font-size:11px;color:var(--t2);">Vous économisez</span><span style="font-size:13px;font-weight:700;color:var(--gr);" id="savings">+14.40 USD</span></div>
+      </div>
+    </div>
+    <div>
+      <div class="sim-phone">
+        <div class="p-notch" style="width:50px;height:4px;margin-bottom:.8rem;"></div>
+        <div class="sp-head">Bonjour, Aminata 👋</div>
+        <div class="sp-sub">Où envoyez-vous de l'argent aujourd'hui ?</div>
+        <div class="sp-input-wrap">
+          <div style="font-size:8px;font-weight:600;color:var(--t2);letter-spacing:.5px;margin-bottom:4px;">VOUS ENVOYEZ (USD)</div>
+          <input class="sp-input" id="simInput" type="number" value="200" min="1" max="10000"/>
+        </div>
+        <div class="sp-swap">⇅</div>
+        <div class="sp-field">
+          <div class="sp-lbl">ILS REÇOIVENT</div>
+          <div class="sp-row">
+            <div class="sp-result" id="simResult">118 400</div>
+            <div class="sp-cur">🌍 XOF</div>
+          </div>
+        </div>
+        <div class="sp-fee">
+          <div class="sp-fee-t" id="simFee">✓ Frais : 0.8% — Soit 1.60 USD</div>
+          <div class="sp-fee-v">🔔 vs WU : jusqu'à 22 USD de frais</div>
+        </div>
+        <button class="sp-btn">Commencer un transfert →</button>
+        <button class="sp-btn2">Voir la comparaison des frais</button>
+      </div>
+    </div>
+  </div>
+</section>
+ 
+<!-- PARCOURS UTILISATEUR -->
+<section class="parcours" id="parcours">
+  <div class="sec-tag">LE PARCOURS</div>
+  <h2 style="font-family:'Syne',sans-serif;font-size:30px;font-weight:800;margin-bottom:0;">Du montant à la réception, en 4 écrans.</h2>
+  <div class="screens-grid">
+    <!-- Écran 1 -->
+    <div class="screen-wrap">
+      <div class="screen-phone">
+        <div class="scr-notch"></div>
+        <div class="scr-header">
+          <span class="scr-back">←</span>
+          <div>
+            <div class="scr-title">Nouveau transfert</div>
+            <div style="font-size:7px;color:var(--t2);text-align:center;">Étape 1 sur 2</div>
+          </div>
+          <span class="scr-cancel">Annuler</span>
+        </div>
+        <div class="scr-progress"><div class="scr-prog-fill" style="width:50%"></div></div>
+        <div class="scr-field">
+          <div class="scr-label">VOUS ENVOYEZ</div>
+          <div class="scr-amount">100 <span style="font-size:11px;font-weight:500;color:var(--t2);">EUR</span></div>
+        </div>
+        <div class="scr-rate">⚡ 1 EUR = 655,957 XOF — Taux du marché en temps réel</div>
+        <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:4px;">
+          <span style="font-size:8px;color:var(--t2);">Destinataire reçoit</span>
+          <span class="scr-arrive">⏱ Arrive en 30 min</span>
+        </div>
+        <div class="scr-field">
+          <div class="scr-amount" style="color:var(--gr);">65 596 <span style="font-size:9px;font-weight:600;background:var(--gr);color:#fff;padding:2px 6px;border-radius:8px;">XOF</span></div>
+        </div>
+      </div>
+      <div class="screen-label">Étape 1 — Montant</div>
+      <div class="screen-sub">Taux en temps réel, arrivée estimée</div>
+    </div>
+    <!-- Écran 2 -->
+    <div class="screen-wrap">
+      <div class="screen-phone">
+        <div class="scr-notch"></div>
+        <div class="scr-header">
+          <span class="scr-back">←</span>
+          <div>
+            <div class="scr-title">Nouveau transfert</div>
+            <div style="font-size:7px;color:var(--t2);text-align:center;">Étape 1 sur 2</div>
+          </div>
+          <span class="scr-cancel">Annuler</span>
+        </div>
+        <div class="scr-progress"><div class="scr-prog-fill" style="width:50%"></div></div>
+        <div class="scr-rate">⚡ 1 EUR = 655,957 XOF</div>
+        <div style="display:flex;justify-content:space-between;margin-bottom:4px;">
+          <span style="font-size:8px;color:var(--t2);">Destinataire reçoit</span>
+          <span class="scr-arrive">⏱ Arrive en 30 min</span>
+        </div>
+        <div class="scr-field" style="margin-bottom:6px;">
+          <div class="scr-amount" style="color:var(--gr);">66 252 XOF</div>
+        </div>
+        <div class="scr-summary">
+          <div style="font-size:8px;font-weight:700;margin-bottom:4px;">Résumé des frais</div>
+          <div class="scr-sum-row"><span>Montant envoyé</span><span>101 EUR</span></div>
+          <div class="scr-sum-row"><span>Frais de transfert</span><span style="color:var(--gr);font-weight:600;">Gratuit</span></div>
+          <div class="scr-sum-total"><span>Total</span><span>101 EUR</span></div>
+        </div>
+        <div class="scr-secure">
+          <div><div class="scr-sec-t">🛡 Transaction sécurisée</div><div class="scr-sec-s">Chiffrement de bout en bout</div></div>
+          <span style="font-size:10px;color:#9CA3AF;">👁</span>
+        </div>
+        <button class="scr-cta">Continuer →</button>
+      </div>
+      <div class="screen-label">Étape 1 — Résumé</div>
+      <div class="screen-sub">Frais gratuits, transaction sécurisée</div>
+    </div>
+    <!-- Écran 3 -->
+    <div class="screen-wrap">
+      <div class="screen-phone">
+        <div class="scr-notch"></div>
+        <div class="scr-header">
+          <span class="scr-back">←</span>
+          <div>
+            <div class="scr-title">Nouveau transfert</div>
+            <div style="font-size:7px;color:var(--t2);text-align:center;">Étape 2 sur 2</div>
+          </div>
+          <span class="scr-cancel">Annuler</span>
+        </div>
+        <div class="scr-progress"><div class="scr-prog-fill" style="width:100%"></div></div>
+        <div style="font-size:8px;font-weight:600;margin-bottom:.4rem;">Envoyer à</div>
+        <div class="scr-contacts">
+          <div class="scr-contact"><div class="scr-av">MA</div><div class="scr-av-name">Maman</div></div>
+          <div class="scr-contact"><div class="scr-av" style="background:#0A6E4F;">PA</div><div class="scr-av-name">Papa</div></div>
+          <div class="scr-contact"><div class="scr-av" style="background:#0D5C3E;">KJ</div><div class="scr-av-name">Kofi Jr</div></div>
+          <div class="scr-contact"><div class="scr-av-new">+</div><div class="scr-av-name">Nouveau</div></div>
+        </div>
+        <div style="font-size:8px;font-weight:600;margin-bottom:.3rem;">Coordonnées</div>
+        <div class="scr-input-field">👤 Nom du destinataire</div>
+        <div class="scr-input-field">📱 +229 96 XX XX XX</div>
+        <div style="font-size:8px;font-weight:600;margin:.4rem 0 .3rem;">Mode de réception</div>
+        <div class="scr-mode">
+          <div class="scr-mode-ico">MT</div>
+          <div><div class="scr-mode-t">MTN MoMo</div><div class="scr-mode-s">Retrait instantané</div></div>
+          <span style="font-size:10px;color:var(--or);">✓</span>
+        </div>
+      </div>
+      <div class="screen-label">Étape 2 — Destinataire</div>
+      <div class="screen-sub">Contacts favoris, MTN MoMo / Moov</div>
+    </div>
+    <!-- Écran 4 -->
+    <div class="screen-wrap">
+      <div class="screen-phone">
+        <div class="scr-notch"></div>
+        <div class="scr-success">
+          <div class="scr-check">✓</div>
+          <div class="scr-suc-t">Transfert envoyé</div>
+          <div class="scr-suc-s">Maman va recevoir les fonds dans quelques minutes</div>
+          <div class="scr-receipt">
+            <div class="scr-rec-amount">65 596 XOF <span style="font-size:9px;font-weight:400;color:var(--t2);">(100 EUR)</span></div>
+            <div class="scr-rec-row"><span>De</span><span style="color:var(--dk);font-weight:600;">Kofi M.</span></div>
+            <div class="scr-rec-row"><span>À</span><span style="color:var(--dk);font-weight:600;">Maman</span></div>
+            <div class="scr-rec-row"><span>Statut</span><span class="scr-rec-status">● En cours de livraison</span></div>
+            <div class="scr-rec-row"><span>ID</span><span style="background:var(--bd);padding:1px 4px;border-radius:4px;font-size:6px;">DC-2026-0415-7X9K</span></div>
+          </div>
+          <div style="background:var(--gy);border-radius:8px;padding:6px;margin-top:5px;display:flex;align-items:center;gap:5px;font-size:8px;color:var(--t2);">
+            ⏰ Arrivée estimée — Dans moins de 30 minutes
+          </div>
+        </div>
+      </div>
+      <div class="screen-label">Confirmation</div>
+      <div class="screen-sub">Reçu détaillé, suivi en temps réel</div>
+    </div>
+  </div>
+</section>
+ 
+<!-- PROFIL & DASHBOARD -->
+<section class="app-screens" id="app-screens">
+  <div class="app-inner">
+    <div class="section-header">
+      <div class="sec-tag">L'APPLICATION</div>
+      <h2>Deux tableaux de bord, une seule app.</h2>
+      <p>Chaque profil a son interface adaptée — diaspora ou résident au Bénin.</p>
+    </div>
+    <div class="app-phones">
+      <!-- PROFIL DIASPORA -->
+      <div class="app-phone-wrap">
+        <div class="app-phone">
+          <div class="prof-notch"></div>
+          <div class="prof-header">
+            <span class="prof-back">←</span>
+            <span class="prof-title">Mon Profil</span>
+          </div>
+          <div class="prof-av-wrap">
+            <div class="prof-av">KM</div>
+            <div>
+              <div class="prof-name">Kofi Mensah</div>
+              <div class="prof-email">kofi.mensah@email.com</div>
+              <div class="prof-badges">
+                <span class="prof-badge-v">✓ Vérifié</span>
+                <span class="prof-badge-p">Premium</span>
+              </div>
+            </div>
+          </div>
+          <div class="prof-stats">
+            <div class="prof-stat"><div class="prof-stat-val">24</div><div class="prof-stat-lbl">ce mois</div></div>
+            <div class="prof-stat"><div class="prof-stat-val" style="color:var(--gr);">186 EUR</div><div class="prof-stat-lbl">vs banques</div></div>
+            <div class="prof-stat"><div class="prof-stat-val">4.9</div><div class="prof-stat-lbl">satisfaction</div></div>
+          </div>
+          <div class="prof-section-lbl">COMPTE</div>
+          <div class="prof-item"><div class="prof-item-left">👤 Informations personnelles</div><span class="prof-item-arr">›</span></div>
+          <div class="prof-item"><div class="prof-item-left">🛡 Sécurité <span class="prof-item-kyc">KYC Vérifié</span></div><span class="prof-item-arr">›</span></div>
+          <div class="prof-item"><div class="prof-item-left">💳 Méthodes de paiement</div><span class="prof-item-arr">›</span></div>
+          <div class="prof-section-lbl">PRÉFÉRENCES</div>
+          <div class="prof-item"><div class="prof-item-left">🔔 Notifications</div><span style="font-size:8px;background:var(--bd);padding:2px 8px;border-radius:8px;color:var(--t2);">OFF</span></div>
+        </div>
+        <div class="app-phone-label">Profil Diaspora</div>
+        <div class="app-phone-sub">24 transferts ce mois · 186 EUR économisés · KYC vérifié</div>
+      </div>
+      <!-- DASHBOARD BÉNIN -->
+      <div class="app-phone-wrap">
+        <div class="app-phone">
+          <div class="dash-notch"></div>
+          <div class="dash-header">
+            <div class="dash-greet">Bonjour, Koffi 👋</div>
+            <div class="dash-sub">Votre solde disponible</div>
+            <div class="dash-balance">345 500 XOF</div>
+          </div>
+          <div class="dash-actions">
+            <div class="dash-action">
+              <div class="dash-action-ico da-teal">↙</div>
+              <div class="dash-action-lbl">Recevoir</div>
+            </div>
+            <div class="dash-action">
+              <div class="dash-action-ico da-blue">📋</div>
+              <div class="dash-action-lbl">Factures</div>
+            </div>
+            <div class="dash-action">
+              <div class="dash-action-ico da-or">+</div>
+              <div class="dash-action-lbl">Retirer</div>
+            </div>
+          </div>
+          <div class="dash-marchand">
+            <div>
+              <div class="dash-marc-t">Paiement Marchand</div>
+              <div class="dash-marc-s">Payez vos achats locaux sans frais via QR Code.</div>
+              <button class="dash-marc-btn">⊞ Scanner</button>
+            </div>
+            <div style="font-size:24px;opacity:.3;color:#fff;">⊞</div>
+          </div>
+          <div class="dash-ops-header">
+            <span class="dash-ops-title">Dernières opérations</span>
+            <span class="dash-ops-voir">VOIR TOUT</span>
+          </div>
+          <div class="dash-op">
+            <div class="dash-op-left">
+              <div class="dash-op-av">AM</div>
+              <div><div class="dash-op-name">Aminata (Diaspora)</div><div class="dash-op-time">À l'instant</div></div>
+            </div>
+            <div class="dash-op-plus">+118 400 XOF</div>
+          </div>
+          <div class="dash-op">
+            <div class="dash-op-left">
+              <div class="dash-op-av dash-op-av2">SB</div>
+              <div><div class="dash-op-name">Paiement SBEE</div><div class="dash-op-time">Hier</div></div>
+            </div>
+            <div class="dash-op-minus">−15 000 XOF</div>
+          </div>
+        </div>
+        <div class="app-phone-label">Dashboard Béninois</div>
+        <div class="app-phone-sub">Solde XOF · Paiement QR · Factures SBEE/SONEB</div>
+      </div>
+    </div>
+  </div>
+</section>
+ 
+<!-- IMPACT -->
+<section class="impact">
+  <div class="impact-inner">
+    <h2>L'impact DiasporaConnect</h2>
+    <p>Chaque transfert compte. Ensemble, nous réduisons le coût des envois d'argent vers le Bénin.</p>
+    <div class="impact-grid">
+      <div class="impact-card">
+        <div class="imp-num" id="c1">0M$</div>
+        <div class="imp-lbl">économisés potentiellement chaque année par les familles béninoises</div>
+      </div>
+      <div class="impact-card">
+        <div class="imp-num" id="c2">0%</div>
+        <div class="imp-lbl">frais moyens des opérateurs traditionnels (WU, MoneyGram)</div>
+      </div>
+      <div class="impact-card">
+        <div class="imp-num" id="c3">0%</div>
+        <div class="imp-lbl">frais seulement avec DiasporaConnect via Celo</div>
+      </div>
+    </div>
+  </div>
+</section>
+ 
+<footer>
+  <span>© 2026 DiasporaConnect · Luminex</span>
+  <div class="badges">
+    <span class="badge-h">MIABE Hackathon 2026 · B-02</span>
+    <span class="badge-c">Propulsé par Celo</span>
+  </div>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
+ 
